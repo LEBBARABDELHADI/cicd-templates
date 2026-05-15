@@ -1,0 +1,11 @@
+.DS_Store
+*.tfstate*
+.terraform/
+.terraform.lock.hcl
+.env
+.env.*
+__pycache__/
+node_modules/
+.idea/
+.vscode/
+*.log
