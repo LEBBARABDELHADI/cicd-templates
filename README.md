@@ -24,4 +24,4 @@ GitHub Actions · GitLab CI · Renovate · semantic-release · trivy
 🚧 Work in progress — part of my 6-month DevOps engineering roadmap.
 
 ## 📜 License
-MIT
+
